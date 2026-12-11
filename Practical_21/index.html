@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Optimised Campus Event</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Campus Events Gallery</h1>
+        <p>Photos and highlights from college activities</p>
+    </header>
+
+    <main>
+        <section class="gallery" aria-label="Event photographs">
+            <img src="campus-event.jpg" alt="Students at the campus event"
+                 width="500" height="260">
+            <img src="club-photo.jpg" alt="Student club members at work"
+                 width="500" height="260" loading="lazy">
+        </section>
+
+        <section>
+            <h2>Event Video</h2>
+            <video controls preload="none" poster="campus-event.jpg" width="500">
+                <source src="event-video.mp4" type="video/mp4">
+                Your browser does not support the video element.
+            </video>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notice Board</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 28px; }
+        h1::before { content: "\2713 "; color: #39735a; }
+        h1::after { content: "  |"; color: #39735a; }
+        ul { list-style: none; padding: 0; max-width: 480px; }
+        li { padding: 10px; }
+        li::before { content: "\2022  "; color: #39735a; }
+        li:nth-child(even) { background-color: #edf1f3; }
+        li:first-child { font-weight: bold; }
+        li:hover { background-color: #e5eee8; }
+        a:link { color: #245b78; }
+        a:visited { color: #704080; }
+        a:hover { color: #9b3d45; }
+        a:active { color: #28734b; }
+        a::after { content: " \2192"; }
+        .notice-text::first-letter { font-size: 2rem; color: #9b3d45; }
+    </style>
+</head>
+<body>
+    <h1>College Notice Board</h1>
+    <ul>
+        <li>CAT registration deadline</li>
+        <li>Annual technology fest</li>
+        <li>Library book return date</li>
+        <li>Inter-department sports trials</li>
+    </ul>
+    <p><a href="https://www.chitkara.edu.in">Visit the university website</a></p>
+    <p class="notice-text">Please read the notices carefully and contact the department
+if you have any questions.</p>
+</body>
+</html>

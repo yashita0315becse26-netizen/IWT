@@ -1,0 +1,22 @@
+Experiment No.: 02
+Title: Personal Profile Webpage using HTML5
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create a personal profile page using the basic HTML5 structure, headings, paragraphs, text -formatting tags, comments and hyperlinks.
+
+Concept:
+HTML gives a webpage its structure. Headings describe sections, paragraphs hold text, formatting elements add meaning, and anchor elements connect to other pages.
+
+Procedure:
+- Create a file named index.html.
+- Add the HTML document structure and profile information.
+- Open the file in a browser and test both hyperlinks.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The profile page displays student details, formatted text, and working external links.

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Profile</title>
+    <style>
+        /* INHERITANCE: font and color set on body pass down to all children */
+        body {
+            font-family: Arial, sans-serif;
+            color: #333333;
+            background-color: #f4f6f9;
+        }
+
+        /* 1. ELEMENT selector: targets every h1 */
+        h1 {
+            color: #1f3a68;
+            text-align: center;
+        }
+
+        /* GROUPING selector: same rule for several elements */
+        h2,
+        h3 {
+            color: #2c5aa0;
+        }
+
+        /* 2. CLASS selector: targets any element with class="card" */
+        .card {
+            background-color: #ffffff;
+            border: 1px solid #cccccc;
+            padding: 15px;
+            margin: 15px auto;
+            width: 70%;
+        }
+
+        /* 3. ID selector: targets the one element with id="name" */
+        #name {
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* 4. ATTRIBUTE selectors */
+        a[target="_blank"] {
+            color: green;
+        }
+
+        input[type="text"] {
+            border: 2px solid #2c5aa0;
+        }
+
+        /* 5. COMBINED selectors */
+        .card p {
+
+            /* descendant: any p inside .card */
+            line-height: 1.5;
+        }
+
+        .card>h2 {
+            /* child: h2 directly inside .card */
+            border-bottom: 2px solid #2c5aa0;
+        }
+
+        p.highlight {
+            /* compound: p that also has class highlight */
+            background-color: #fff3b0;
+        }
+
+        h2+p {
+            /* adjacent sibling: p right after an h2 */
+            font-style: italic;
+        }
+
+        /* SPECIFICITY demo: all three target the same paragraph */
+        p {
+            color: gray;
+        }
+
+        /* element = 0,0,1 (lowest) */
+        .special {
+            color: blue;
+        }
+
+        /* class = 0,1,0 */
+        #final {
+            color: red;
+        }
+
+        /* id = 1,0,0 (highest) */
+
+        /* Inheritance override: a child can set its own value */
+        .note {
+            color: #b00020;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Student Profile</h1>
+
+    <div class="card">
+        <h2>Personal Details</h2>
+        <p>Profile of a first-year B.E. (CSE) student.</p>
+        <p id="name">Yashita Mehta</p>
+        <p>Roll No.: 2610990315</p>
+        <p>Course: B.E. (CSE), Semester 1</p>
+        <p class="highlight">University: Chitkara University, Punjab</p>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>C Programming</li>
+            <li>HTML and CSS</li>
+            <li class="note">Learning cybersecurity</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Specificity Demo</h2>
+        <p>Element selector only: gray.</p>
+        <p class="special">Class beats element: blue.</p>
+        <p class="special" id="final">ID beats class and element: red.</p>
+    </div>
+
+    <div class="card">
+        <h2>Links and Form</h2>
+        <p><a href="https://www.chitkara.edu.in" target="_blank">University site (attribute selector: green)</a></p>
+        <p>
+            <label for="nick">Nickname:</label>
+            <input type="text" id="nick">
+        </p>
+    </div>
+</body>
+
+</html>

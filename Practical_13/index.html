@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Card Layout - CSS Box Model</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            margin: 0;
+            padding: 24px;
+            text-align: center;
+        }
+        .card {
+            display: inline-block;
+            vertical-align: top;
+            width: 260px;
+            margin: 15px;
+            padding: 20px;
+            background-color: #ffffff;
+            border: 2px solid #1f3a68;
+            border-radius: 8px;
+            text-align: center;
+        }
+        .card h2 {
+            margin: 10px 0;
+            color: #1f3a68;
+        }
+        .card p {
+            margin: 8px 0;
+            color: #555555;
+        }
+        .price {
+            background-color: #fff3b0;
+            padding: 8px;
+            border: 1px dashed #b8860b;
+            font-weight: bold;
+            color: #222222;
+        }
+        .btn {
+            background-color: #1f3a68;
+            color: #ffffff;
+            width: 100%;
+            height: 40px;
+            border: none;
+            border-radius: 4px;
+            margin-top: 14px;
+            cursor: pointer;
+            font-size: 15px;
+        }
+        .btn:hover {
+            background-color: #2c5aa0;
+        }
+    </style>
+</head>
+<body>
+    <h1>Featured Products</h1>
+    <div class="card">
+        <h2>Smart Watch</h2>
+        <p>Track your activity and stay connected.</p>
+        <p class="price">Rs. 2,499</p>
+        <button class="btn">Buy Now</button>
+    </div>
+    <div class="card">
+        <h2>Wireless Earbuds</h2>
+        <p>Clear audio with long battery life.</p>
+        <p class="price">Rs. 1,499</p>
+        <button class="btn">Buy Now</button>
+    </div>
+    <div class="card">
+        <h2>Laptop Stand</h2>
+        <p>Ergonomic aluminium stand for daily study.</p>
+        <p class="price">Rs. 899</p>
+        <button class="btn">Buy Now</button>
+    </div>
+</body>
+</html>

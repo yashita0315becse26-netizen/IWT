@@ -1,0 +1,27 @@
+Experiment No.: 24
+Title: Mini Project: Responsive Student Tech Club Website
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Develop a responsive website integrating HTML5, CSS3, Bootstrap, form validation, testing and deployment concepts.
+
+Concept:
+The mini project combines a responsive navigation bar, a hero section, Bootstrap cards, an image and a validated join form. Bootstrap handles the grid and common components, while a small CSS file adds the project - specific appearance.
+
+Procedure:
+- Create index.html and style.css in one project folder.
+- Keep the image file tech-club.jpg in the same folder.
+- Open the page and test the navbar, section links and form validation.
+- Check the layout at phone, tablet and desktop widths.
+- Upload the files to GitHub and enable GitHub Pages.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The mini project combines Bootstrap navigation and cards with a responsive hero section, image, validated form and custom CSS.
+
+Note:
+Project checks: [ ] Image added [ ] Navbar tested [ ] Form validation tested [ ] Mobile layout checked [ ] GitHub Pages link added. Published website URL: ______________________________________________

@@ -1,0 +1,23 @@
+Experiment No.: 06
+Title: Student Registration Form
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create a student registration form using text and password fields, radio buttons, checkboxes, a dropdown list, a textarea and buttons.
+
+Concept:
+Forms collect information from users. The name attribute identifies submitted values, radio buttons allow one choice from a group, and checkboxes allow multiple choices.
+
+Procedure:
+- Create a form with method="post".
+- Add labelled fields for name and password.
+- Add radio buttons, checkboxes, a course list and an address field.
+- Test the Register and Clear buttons.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The form shows the requested input controls and allows the user to enter and reset sample registration information.

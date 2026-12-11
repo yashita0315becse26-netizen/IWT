@@ -1,0 +1,23 @@
+Experiment No.: 08
+Title: Online Course Webpage with Meta Tags and SEO
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Prepare an online course webpage using a page title, meta tags, favicon, semantic elements and basic search - engine information.
+
+Concept:
+Metadata is placed inside the head element. The title appears in the browser tab, while description and author provide information about the page. A favicon identifies the site in the browser tab.
+
+Procedure:
+- Add the character encoding and viewport settings.
+- Write a clear title and description for the course.
+- Set the author name and link a favicon file.
+- Organize the course information with semantic HTML elements.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The course page has an informative browser title, metadata, a favicon reference and semantic content sections.

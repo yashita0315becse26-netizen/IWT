@@ -1,0 +1,23 @@
+Experiment No.: 03
+Title: Department Webpage using Semantic Elements
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Build a department webpage using semantic elements such as header, nav, main, section, article, aside and footer.
+
+Concept:
+Semantic elements describe the purpose of each part of a webpage. They make page structure easier to understand for developers, browsers and assistive technologies.
+
+Procedure:
+- Create the header and navigation menu.
+- Add separate sections for department information and programmes.
+- Use article for individual course details, aside for a notice and footer for contact information.
+- Click the navigation links to check the section jumps.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The webpage is divided into meaningful semantic sections, and the menu links move to the selected section.

@@ -1,0 +1,96 @@
+<!-- Practical 15: Responsive News Portal -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Responsive News Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body { font-family: Arial; margin: 10px; }
+        .stories { display: flex; gap: 15px; }
+        .story { background: #eeeeee; padding: 15px; flex: 1; }
+        @media (max-width: 600px) {
+            .stories { flex-direction: column; }
+        }
+    </style>
+    <style>
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333333;
+            background-color: #f7f8fa;
+            line-height: 1.5;
+            margin: 20px;
+        }
+        h1, h2, h3 {
+            color: #24476b;
+        }
+        h1 {
+            font-size: 28px;
+        }
+        h2 {
+            border-bottom: 1px solid #d5dde5;
+            padding-bottom: 5px;
+        }
+        mark, .highlight {
+            background-color: #fff1a8;
+            color: #333333;
+            padding: 2px 4px;
+        }
+        a {
+            color: #245b91;
+            transition: color 0.2s ease;
+        }
+        a:hover {
+            color: #c05a24;
+        }
+        button, input[type="submit"], input[type="reset"] {
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+        button:hover, input[type="submit"]:hover, input[type="reset"]:hover {
+            background-color: #dce8f3;
+
+}
+        input:focus, select:focus, textarea:focus {
+            outline: 2px solid #9bb9d4;
+            outline-offset: 1px;
+        }
+        table {
+            border-collapse: collapse;
+            max-width: 100%;
+        }
+        th, td {
+            border: 1px solid #cfd6dd;
+            padding: 7px 10px;
+        }
+        th {
+            background-color: #e8eef4;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+        @media (max-width: 600px) {
+            body { margin: 12px; }
+            table { display: block; overflow-x: auto; }
+        }
+    </style>
+
+</head>
+<body>
+    <!-- Enhanced visual design: theme colours, responsive spacing, hover and focus states. -->
+    <header>
+        <h1>Daily News</h1>
+        <nav><a href="#">Home</a> | <a href="#">World</a> | <a href="#">Sports</a></nav>
+    </header>
+
+    <h2>Latest Technology News</h2>
+    <p>Read the latest updates from the world of technology.</p>
+
+    <div class="stories">
+        <div class="story"><h3>Education</h3><p>New learning tools are available.</p></div>
+        <div class="story"><h3>Science</h3><p>Read about new discoveries.</p></div>
+        <div class="story"><h3>Sports</h3><p>See the latest sports updates.</p></div>
+    </div>
+</body>
+</html>

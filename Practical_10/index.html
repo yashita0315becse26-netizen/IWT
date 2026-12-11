@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accessible Student Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            font-size: 1rem;
+            line-height: 1.6;
+            color: #222;
+            background-color: #ffffff;
+            margin: 24px;
+        }
+        .skip-link {
+            position: absolute;
+            left: -1000px;
+            top: 8px;
+            background: #ffffff;
+            padding: 8px;
+        }
+        .skip-link:focus { left: 10px; }
+        a:focus, input:focus, button:focus, textarea:focus {
+            outline: 3px solid #d97706;
+        }
+        img { max-width: 100%; height: auto; }
+        fieldset { max-width: 450px; padding: 16px; }
+    </style>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header>
+        <h1>Student Information Page</h1>
+    </header>
+
+    <nav aria-label="Main navigation">
+        <a href="#main">Home</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main id="main" tabindex="-1">
+        <img src="campus.jpg" alt="Main building on the college campus" width="420">
+
+        <section id="contact" aria-labelledby="contact-title">
+            <h2 id="contact-title">Contact Form</h2>
+
+<form action="#" method="post">
+                <fieldset>
+                    <legend>Your Details</legend>
+                    <p>
+                        <label for="name">Name:</label><br>
+                        <input type="text" id="name" name="name" autocomplete="name"
+required>
+                    </p>
+                    <p>
+                        <label for="email">Email:</label><br>
+                        <input type="email" id="email" name="email"
+                               aria-describedby="email-help" required>
+                        <small id="email-help">Example: name@example.com</small>
+                    </p>
+                    <button type="submit">Send Message</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+
+    <footer><p>Chitkara University, Punjab, India</p></footer>
+</body>
+</html>

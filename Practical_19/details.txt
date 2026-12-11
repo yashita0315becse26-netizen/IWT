@@ -1,0 +1,23 @@
+Experiment No.: 19
+Title: Student Portal Interface using Bootstrap
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Build a student portal interface using a Bootstrap navbar, responsive navigation, cards, grid columns, buttons and a form.
+
+Concept:
+Bootstrap components provide ready-made styles and responsive behaviour. The navbar collapse script allows the navigation menu to open and close on smaller screens.
+
+Procedure:
+- Add the Bootstrap CSS and JavaScript bundle.
+- Create a responsive navigation bar.
+- Display course cards in a three-column grid.
+- Add a login form and test the required fields.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The portal displays a responsive navbar, course cards and a login form. The menu toggle works when the Bootstrap JavaScript bundle is available.

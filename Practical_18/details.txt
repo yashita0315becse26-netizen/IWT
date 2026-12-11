@@ -1,0 +1,23 @@
+Experiment No.: 18
+Title: Bootstrap Grid System and Utility Classes
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create a responsive webpage layout using the Bootstrap grid system and utility classes.
+
+Concept:
+Bootstrap uses a 12-column grid. Classes such as col-md-4 divide a row into three equal columns on medium screens and above. Utility classes provide spacing, colours, borders and alignment.
+
+Procedure:
+- Include the Bootstrap stylesheet from its CDN.
+- Place the content inside a container and row.
+- Use col-12 and col-md-4 to create responsive columns.
+- Use utility classes for padding, background, text colour and spacing.
+
+Source Files Included:
+index.html
+
+Expected Result:
+Bootstrap displays three equal columns on medium and larger screens, and stacks them on narrow screens. The lower row uses an 8/4 column split.

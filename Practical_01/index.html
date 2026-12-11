@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Client-Server Demo</title>
+</head>
+<body>
+  <h1>Client-Server Demo</h1>
+  <p>Open Developer Tools (F12), go to the Network tab and click the button.</p>
+  <button onclick="sendRequest()">Send HTTP GET Request</button>
+  <pre id="result">Waiting...</pre>
+  <script>
+    function sendRequest() {
+      fetch("https://jsonplaceholder.typicode.com/users/1")
+        .then(function (response) {
+          return response.text().then(function (data) {
+            document.getElementById("result").textContent =
+              "Status: " + response.status + "\n\n" + data;
+          });
+        })
+        .catch(function (error) {
+          document.getElementById("result").textContent = "Error: " + error;
+        });
+    }
+  </script>
+</body>
+</html>

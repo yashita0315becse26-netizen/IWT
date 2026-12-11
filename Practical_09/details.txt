@@ -1,0 +1,23 @@
+Experiment No.: 09
+Title: Student Portal Webpage using UI / UX Principles
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create a student portal with clear navigation, structured content, a feedback form and a visible confirmation message.
+
+Concept:
+A useful interface should have clear labels, consistent colours, readable spacing and feedback after an action. CSS styles the page, while a small JavaScript function handles form submission.
+
+Procedure:
+- Create Home, Courses and Feedback navigation links.
+- Use separate content sections with consistent card styling.
+- Add a form for the student name and feedback.
+- Submit the form and observe the confirmation message.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The portal provides simple navigation, readable content panels and a confirmation message after feedback is submitted.

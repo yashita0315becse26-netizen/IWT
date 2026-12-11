@@ -1,0 +1,27 @@
+Experiment No.: 22
+Title: Deployment of a Website on GitHub Pages
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Deploy a static website on GitHub Pages by creating a repository and publishing the website files.
+
+Concept:
+GitHub Pages hosts static files such as HTML and CSS. The main page is usually named index.html. A repository can be published from its main branch through the Pages settings.
+
+Procedure:
+- Sign in to GitHub and create a public repository named student-site.
+- Upload index.html, about.html and style.css to the repository root.
+- Open Settings, choose Pages, and select Deploy from a branch.
+- Select the main branch and the root folder, then save.
+- Open the published URL after the deployment finishes and test both pages.
+
+Source Files Included:
+index.html, about.html, style.css
+
+Expected Result:
+The website can be accessed through its GitHub Pages URL after the repository is published.
+
+Note:
+Published website URL: https://github.com/ayush0579becse26-eng/

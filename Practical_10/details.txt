@@ -1,0 +1,23 @@
+Experiment No.: 10
+Title: Accessible College / Student Webpage
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Improve a student webpage with semantic structure, alternative text, accessible form labels, keyboard navigation and visible focus styles.
+
+Concept:
+Accessibility helps more people use a webpage. Semantic landmarks, descriptive image text, connected labels and keyboard focus indicators make the page easier to navigate.
+
+Procedure:
+- Add a skip link that moves directly to the main content.
+- Use header, nav, main and footer landmarks.
+- Give the image meaningful alternative text and connect labels to inputs.
+- Use the Tab key to test the links and form controls.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The page includes semantic landmarks, meaningful image text, accessible labels, a skip link and visible keyboard focus.

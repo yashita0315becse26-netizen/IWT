@@ -1,0 +1,26 @@
+Experiment No.: 20
+Title: Debugging and Validating HTML and CSS
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Identify common HTML and CSS errors, correct them and check the final page using browser Developer Tools and online validators.
+
+Concept:
+A missing colon, misspelled CSS property, incorrect closing tag or broken link can affect a webpage. Validation tools help find syntax errors, while Developer Tools help inspect layout and console messages.
+
+Procedure:
+- Save the first example as error.html and inspect the problems.
+- Use the correction list to identify each error.
+- Save the corrected example as fixed.html.
+- Open fixed.html, test the links and check it with the HTML and CSS validators.
+
+Source Files Included:
+error.html, fixed.html
+
+Expected Result:
+The corrected page uses valid HTML tags, CSS declarations, link attributes and image alternative text. The first file is intentionally incorrect for comparison.
+
+Note:
+Main corrections: added lang, charset and viewport; corrected colour/centre, the missing colon and px unit; fixed the heading close tag, href spelling and contact anchor; added image alt text; closed the paragraph elements.

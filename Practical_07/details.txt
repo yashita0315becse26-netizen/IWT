@@ -1,0 +1,23 @@
+Experiment No.: 07
+Title: Registration Form with HTML5 Validation
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Improve the registration form by using HTML5 validation attributes such as required, pattern, min, max, minlength and maxlength.
+
+Concept:
+HTML5 validation checks common input rules in the browser before a form is submitted. For example, type="email" checks the email format and pattern can check a fixed number of digits.
+
+Procedure:
+- Add required to the fields that must be completed.
+- Set minimum and maximum lengths for the name and password.
+- Use type="email" and a ten-digit mobile pattern.
+- Enter both valid and invalid values to test the browser messages.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The browser prevents submission when required fields are empty or when the entered values do not match the validation rules.

@@ -1,0 +1,23 @@
+Experiment No.: 12
+Title: CSS Selectors, Specificity and Inheritance
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Demonstrate element, class, ID, attribute and combined selectors, together with CSS specificity and inheritance.
+
+Concept:
+Selectors choose which HTML elements receive a style. When rules conflict, more specific selectors usually take priority. Some properties, such as font family and text colour, can also be inherited from a parent element.
+
+Procedure:
+- Create a profile card with a heading, details and a link.
+- Apply element, class, ID, attribute and combined selectors.
+- Compare the paragraph, class and ID colour rules to observe specificity.
+- Notice which styles are inherited from the profile card.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The profile card demonstrates the different selector types. The ID rule for the group paragraph overrides the less-specific colour rules.

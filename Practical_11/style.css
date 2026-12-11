@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f7;
+    line-height: 1.6;
+    margin: 28px;
+}
+
+#notice {
+    color: #315d75;
+    font-weight: bold;
+}
+
+.sample-box {
+    width: 55%;
+    padding: 16px;
+    margin-top: 18px;
+    border: 2px solid #708b91;
+
+background-color: #ffffff;
+    text-align: center;
+}

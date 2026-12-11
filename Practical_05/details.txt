@@ -1,0 +1,23 @@
+Experiment No.: 05
+Title: College Event Webpage with Image, Audio and Video
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create an event webpage that displays an image and embeds audio and video using HTML5 media elements.
+
+Concept:
+The figure and figcaption elements pair an image with a caption. The audio and video elements provide built-in playback controls. The media files must be kept in the same folder as the HTML file or their paths must be updated.
+
+Procedure:
+- Keep the files campus-event.jpg, welcome.mp3 and event-video.mp4 in the project folder.
+- Add an image with suitable alternative text.
+- Add audio and video elements with controls.
+- Open the page and test the media controls.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The browser displays the event picture and provides controls to play the supplied audio and video files.

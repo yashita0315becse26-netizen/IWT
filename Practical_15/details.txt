@@ -1,0 +1,23 @@
+Experiment No.: 15
+Title: Responsive News Portal using Media Queries
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Build a news webpage that adapts to mobile, tablet and desktop screens using relative units, breakpoints and media queries.
+
+Concept:
+A media query applies CSS only when a screen condition is met. A one-column layout suits narrow screens, while wider screens can display more columns.
+
+Procedure:
+- Create a header and three news articles.
+- Set the default grid to one column.
+- Add a media query for two columns on medium screens.
+- Add another media query for three columns on wider screens.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The news layout shows one, two or three columns depending on the browser width.

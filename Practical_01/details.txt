@@ -1,0 +1,23 @@
+Experiment No.: 01
+Title: Client-Server Architecture and HTTP Requests / Responses
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Yashita Mehta | Roll No.: 2610990315 | Group: G11
+=================================================================
+
+Aim:
+Explain the client-server model and observe an HTTP GET request and its response through browser Developer Tools.
+
+Concept:
+A browser acts as a client. It sends an HTTP request to a server, and the server replies with a status code and data. In this activity, the fetch() function requests sample user data from a public testing API.
+
+Procedure:
+- Save the code as index.html and open it in a browser.
+- Press F12 and select the Network tab.
+- Click Load User Details and select the request to the users endpoint.
+- Observe the request method, URL, status code, response headers and response data.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The browser sends a GET request and displays the returned user name and email along with the HTTP status.

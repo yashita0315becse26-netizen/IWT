@@ -1,0 +1,23 @@
+Experiment No.: 04
+Title: Course Information Webpage using Lists, Tables and Links
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Create a course information page using ordered lists, nested unordered lists, a timetable table and hyperlinks.
+
+Concept:
+Ordered lists show items in sequence, unordered lists show grouped items, and tables present information in rows and columns. Internal links can move the user to a section of the same page.
+
+Procedure:
+- Add a navigation menu with links to each section.
+- Write the subjects as an ordered list.
+- Create a nested list for HTML and CSS topics.
+- Build a timetable with table headings and a cell spanning two columns.
+
+Source Files Included:
+index.html
+
+Expected Result:
+The page contains ordered and nested lists, a timetable with a merged cell, and working navigation and reference links.

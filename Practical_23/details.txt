@@ -1,0 +1,27 @@
+Experiment No.: 23
+Title: Maintenance of a Deployed Website
+Subject: Introduction to Web Technologies (26CSE0106)
+Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+=================================================================
+
+Aim:
+Maintain a deployed website by updating content, checking links, validating HTML and CSS and testing responsive behaviour.
+
+Concept:
+Website maintenance involves checking that links work, correcting page content, validating code and reviewing the layout on different screen sizes. Changes are saved to the repository and then published again.
+
+Procedure:
+- Open the website repository and edit the existing files.
+- Add the latest update information to the home page.
+- Open every navigation link and correct any broken destination.
+- Run HTML and CSS validation and check the page at mobile and desktop widths.
+- Commit the changes and confirm that the published page has updated.
+
+Source Files Included:
+index.html, about.html, style.css
+
+Expected Result:
+The updated site contains revised content and responsive styling. Final maintenance is complete after the user verifies the live page and links.
+
+Note:
+Maintenance check: [ ] Links checked [ ] HTML validated [ ] CSS validated [ ] Mobile view checked [ ] Changes published
