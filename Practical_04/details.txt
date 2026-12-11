@@ -1,7 +1,7 @@
 Experiment No.: 04
 Title: Course Information Webpage using Lists, Tables and Links
 Subject: Introduction to Web Technologies (26CSE0106)
-Student Name: Ayush Sareen | Roll No.: 2610990579 | Group: G11
+Student Name: Yashita Mehta | Roll No.: 2610990315 | Group: G11
 =================================================================
 
 Aim:
